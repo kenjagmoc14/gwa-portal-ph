@@ -1,2 +1,19 @@
+# Ignore database files
 *.sql
+
+# Ignore database configuration files
 db_connect.php
+
+# Ignore local environment files
+.env
+*.env
+
+# Ignore system and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Ignore XAMPP and temp files
+xampp/
+tmp/
