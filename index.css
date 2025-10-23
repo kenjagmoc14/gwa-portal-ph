@@ -1,0 +1,231 @@
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #f3f5f9;
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      color: #333;
+    }
+
+    /* === NAVIGATION === */
+    nav {
+      background-color: #007bff;
+      color: #fff;
+      padding: 14px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    }
+
+    nav .logo {
+      font-size: 20px;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: opacity 0.2s;
+    }
+
+    nav ul li a:hover {
+      opacity: 0.85;
+      text-decoration: underline;
+    }
+
+    /* === INTRO SECTION === */
+    .intro {
+      text-align: center;
+      margin: 50px auto 30px;
+      max-width: 700px;
+      padding: 0 15px;
+    }
+
+    .intro h1 {
+      color: #007bff;
+      font-size: 26px;
+      margin-bottom: 12px;
+    }
+
+    .intro p {
+      color: #555;
+      line-height: 1.6;
+      font-size: 15px;
+    }
+
+    /* === FORM CONTAINERS === */
+    .container {
+      background-color: #fff;
+      width: 400px;
+      margin: 25px auto 50px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      padding: 40px 35px;
+      text-align: center;
+    }
+
+    .form-title {
+      color: #007bff;
+      font-size: 22px;
+      margin-bottom: 25px;
+    }
+
+    /* === INPUTS === */
+    .input-group {
+      position: relative;
+      margin-bottom: 22px;
+      text-align: left;
+    }
+
+    .input-group i {
+      position: absolute;
+      top: 50%;
+      left: 10px;
+      transform: translateY(-50%);
+      color: #888;
+    }
+
+    .input-group input {
+      width: 100%;
+      padding: 10px 12px 10px 35px;
+      font-size: 14px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .input-group input:focus {
+      border-color: #007bff;
+    }
+
+    /* === BUTTONS === */
+    .btn {
+      background-color: #007bff;
+      color: #fff;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      border-radius: 6px;
+      font-size: 15px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #005ec4;
+    }
+
+    /* === OR DIVIDER === */
+    .or {
+      margin: 20px 0;
+      color: #555;
+      font-size: 14px;
+      text-align: center;
+    }
+
+    /* === SOCIAL ICONS === */
+    .iconS {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 15px;
+    }
+
+    .iconS i {
+      font-size: 22px;
+      color: #007bff;
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+
+    .iconS i:hover {
+      color: #0056b3;
+    }
+
+    /* === LINKS === */
+    .links {
+      margin-top: 10px;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .links button {
+      background: none;
+      border: none;
+      color: #007bff;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .links button:hover {
+      text-decoration: underline;
+    }
+
+    /* === RECOVER PASSWORD === */
+    .recover {
+      text-align: right;
+      margin-bottom: 10px;
+    }
+
+    .recover a {
+      color: #007bff;
+      text-decoration: none;
+      font-size: 13px;
+    }
+
+    .recover a:hover {
+      text-decoration: underline;
+    }
+
+    /* === FOOTER === */
+    footer {
+      background-color: #007bff;
+      color: #fff;
+      text-align: center;
+      padding: 14px 0;
+      font-size: 14px;
+      margin-top: auto;
+    }
+
+    /* === RESPONSIVE === */
+    @media (max-width: 480px) {
+      nav ul {
+        gap: 10px;
+      }
+
+      .intro {
+        margin: 30px 15px;
+      }
+
+      .intro h1 {
+        font-size: 20px;
+      }
+
+      .container {
+        width: 90%;
+        padding: 25px 20px;
+      }
+
+      .form-title {
+        font-size: 20px;
+      }
+    }
