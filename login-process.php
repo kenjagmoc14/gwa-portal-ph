@@ -35,7 +35,7 @@ if(isset($_POST['signIn'])){
         $row = $result->fetch_assoc();
         if(password_verify($password, $row['password'])){
             $_SESSION['email'] = $row['email'];
-            header("Location: Home.php");
+            header("Location: home.php");
             exit();
         } else {
             echo "Incorrect password";
